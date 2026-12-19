@@ -26,7 +26,7 @@ jobs:
       - uses: mkmik/todography@d52759db7a6631317866a36568002be4fd7a96f0 # v0.16.0
       - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2
         with:
-          tool: mdbook@0.4.40
+          tool: mdbook@0.5.4
       - run: docs/build.sh
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
